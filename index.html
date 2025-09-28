@@ -60,7 +60,50 @@
 
     .logo-wrap{width:64px; height:64px}
     .download-link{background:#fff; padding:8px 10px; border-radius:8px; border:1px solid #eee}
-  </style>
+
+    /* HAMBURGER MENU */
+    .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+    }
+    .hamburger div {
+    width: 25px;
+    height: 3px;
+    background: var(--deep);
+    border-radius: 2px;
+    }
+
+    @media (max-width: 739px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 10px 18px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        z-index: 50;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+</style>
 </head>
 <body>
   <header>
@@ -75,6 +118,13 @@
           <p>By Mrs. Sushama Gang — Homemade & Hygienic</p>
         </div>
       </div>
+
+      <!-- Hamburger menu icon -->
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
 
       <nav class="nav-links">
         <a href="#products">Products</a>
@@ -287,6 +337,12 @@
     //   a.href = url; a.download = 'soham-gruhaudyog-logo.svg'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
     // });
 
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    });
   </script>
 </body>
 </html>
