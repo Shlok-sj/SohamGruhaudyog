@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Soham Gruhaudyog — Homemade Khakra & Faral</title>
+  <meta name="description" content="Soham Gruhaudyog - Homemade Khakra and Diwali faral by Mrs. Sushama Gang" />
+  <style>
+    :root{
+      --amber:#ffb74d;
+      --deep:#5b2e0c;
+      --bg:#fffaf0;
+      --card:#ffffff;
+      --muted:#6b6b6b;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#fff,#fff7ea); color:#222}
+    a{color:var(--deep); text-decoration:none}
+    header{backdrop-filter: blur(6px); background:rgba(255,255,255,0.85); position:sticky; top:0; z-index:40; box-shadow:0 1px 6px rgba(0,0,0,0.06)}
+    .container{max-width:1100px; margin:0 auto; padding:18px}
+
+    .nav{display:flex; align-items:center; justify-content:space-between}
+    .brand{display:flex; gap:12px; align-items:center}
+    .brand h1{margin:0; font-size:18px}
+    .brand p{margin:0; font-size:12px; color:var(--muted)}
+
+    .nav-links{display:flex; gap:14px; align-items:center}
+    .btn{background:var(--amber); color:#fff; padding:8px 12px; border-radius:8px; font-weight:600}
+    .small-btn{padding:6px 10px; border-radius:8px; border:1px solid #f0c27a; background:transparent}
+
+    main{padding:28px 18px}
+    .hero{display:grid; grid-template-columns:1fr; gap:20px; align-items:center}
+    .hero h2{font-size:28px; margin:0}
+    .hero p{color:var(--muted); margin-top:8px}
+    .hero .ctas{margin-top:14px; display:flex; gap:10px}
+
+    .card{background:var(--card); border-radius:12px; padding:14px; box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+    .products-grid{display:grid; grid-template-columns:repeat(1,1fr); gap:14px; margin-top:12px}
+    .product{display:flex; gap:12px; align-items:center}
+    .product img{width:120px; height:80px; object-fit:cover; border-radius:10px}
+    .product-info{flex:1}
+    .price{font-weight:700; color:var(--deep)}
+
+    .two-col{display:grid; grid-template-columns:1fr 360px; gap:18px}
+
+    .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+    .gallery img{width:100%; height:120px; object-fit:cover; border-radius:8px}
+
+    footer{padding:20px 18px; text-align:center; color:var(--muted)}
+
+    @media(min-width:740px){
+      .hero{grid-template-columns:1fr 1fr}
+      .products-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(min-width:980px){
+      .products-grid{grid-template-columns:repeat(3,1fr)}
+    }
+
+    .logo-wrap{width:64px; height:64px}
+    .download-link{background:#fff; padding:8px 10px; border-radius:8px; border:1px solid #eee}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- inline logo -->
+        <div class="logo-wrap" id="logo-wrap">
+          <!-- SVG inserted by JS for easy download -->
+        </div>
+        <div>
+          <h1>Soham Gruhaudyog</h1>
+          <p>By Mrs. Sushama Gang — Homemade & Hygienic</p>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" id="call-btn">Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h2>Taste of Tradition — <span style="color:var(--amber)">Ghar ka swaad</span></h2>
+        <p>Authentic homemade Khakra aur Diwali faral — haath se bana, bilkul ghar ke jaisa. Fresh ingredients aur hygienic packing.</p>
+
+        <div class="ctas">
+          <button class="btn" id="order-now">Order Now<span id="price-span"></span></button>
+          <button class="small-btn" id="whatsapp-btn">WhatsApp / Contact</button>
+        </div>
+
+        <div style="margin-top:14px; color:var(--muted); font-size:14px">
+          <div><strong>Run by:</strong> Mrs. Sushama Gang</div>
+          <div style="margin-top:6px">Authentic recipes • Fresh ingredients • Hygienic packing</div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; align-items:center; justify-content:center; padding:0; overflow:hidden">
+        <img src="https://via.placeholder.com/900x560?text=Handmade+Khakra" alt="Khakra" style="width:100%; height:100%; object-fit:cover" />
+      </div>
+    </section>
+
+    <!-- PRODUCTS + SIDEBAR -->
+    <section class="two-col" style="margin-top:22px">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <h3 style="margin:0">Products</h3>
+          <div style="color:var(--muted); font-size:13px">Price shown per KG <span id="price-span-2"></span></strong></div>
+        </div>
+
+        <div class="products-grid" id="products-list">
+          <!-- products inserted by JS -->
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h4 style="margin-top:0">Quick Info</h4>
+          <p style="margin:6px 0; color:var(--muted)">Phone / WhatsApp par order karein: <strong id="phone-display">+91-9326706767</strong></p>
+
+          <!-- <div style="display:flex; gap:8px; margin-top:8px">
+            <button class="small-btn" id="download-logo">Download Logo (SVG)</button>
+            <a class="download-link" id="logo-download-link" href="#">Preview</a>
+          </div> -->
+
+          <hr style="margin:12px 0" />
+          <p style="color:var(--muted); font-size:13px">Note: For orders please call or WhatsApp.</p>
+        </div>
+
+        <div style="height:12px"></div>
+
+        <div class="card">
+          <h4 style="margin-top:0">Diwali Faral</h4>
+          <ul style="margin:8px 0 0 18px; color:var(--muted)">
+            <li>Karajni</li> 
+            <li>Barfi</li>
+            <li>Laddoo</li>
+            <li>Chakali</li>
+            <li>Shankarpale</li>
+            <li>Wheat Flour Kurkura</li>
+            <li>Maka Chivda</li>
+            <li>Pohe Chivda</li>
+            <li>Bhajke Pohe Chivda</li>
+            <li>Murmura Chivda</li>
+            <li>Sev</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" style="margin-top:22px">
+      <div class="card">
+        <h3 style="margin-top:0">About Soham Gruhaudyog</h3>
+        <p style="color:var(--muted)">Soham Gruhaudyog ki shuruaat Mrs. Sushama Gang ke haathon se hui. Hum ghar ke asli taste aur hygiene ko importance dete hain — har product haath se bana hota hai bina artificial preservatives ke.</p>
+
+        <div style="display:flex; gap:18px; margin-top:12px; align-items:center">
+          <img src="https://via.placeholder.com/160x120?text=Mrs+Sushama" alt="owner" style="width:160px; height:120px; object-fit:cover; border-radius:8px" />
+          <div>
+            <h4 style="margin:0">Why choose us?</h4>
+            <ul style="margin:8px 0 0 18px; color:var(--muted)">
+              <li>Authentic ghar ka swaad</li>
+              <li>Hygienic packing</li>
+              <li>Fresh ingredients</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" style="margin-top:22px">
+      <h3>Gallery</h3>
+      <!-- <p style="color:var(--muted); margin-top:6px">(Placeholders — replace with real photos later)</p> -->
+      <div class="gallery" style="margin-top:10px">
+        <img src="https://via.placeholder.com/600x400?text=Diwali+Faral+1" alt="g1" />
+        <img src="https://via.placeholder.com/600x400?text=Diwali+Faral+2" alt="g2" />
+        <img src="https://via.placeholder.com/600x400?text=Khakra+Closeup" alt="g3" />
+        <img src="https://via.placeholder.com/600x400?text=Packing+and+Box" alt="g4" />
+        <img src="https://via.placeholder.com/600x400?text=Family+Recipe" alt="g5" />
+        <img src="https://via.placeholder.com/600x400?text=Storefront" alt="g6" />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="margin-top:22px">
+      <div class="card">
+        <h3 style="margin-top:0">Contact / Order</h3>
+        <p style="color:var(--muted)">Phone / WhatsApp par order karein: <strong id="phone-display-2">+91-XXXXXXXXXX</strong></p>
+
+        <form onsubmit="event.preventDefault(); alert('please call or WhatsApp to place order');" style="display:grid; gap:8px; margin-top:10px">
+          <input placeholder="Name" style="padding:10px; border-radius:8px; border:1px solid #eee"  disabled/>
+          <input placeholder="Phone number" style="padding:10px; border-radius:8px; border:1px solid #eee"  disabled/>
+          <input placeholder="Address" style="padding:10px; border-radius:8px; border:1px solid #eee"  disabled/>
+          <textarea placeholder="Order details (product, qty)" style="padding:10px; border-radius:8px; border:1px solid #eee" disabled></textarea>
+          <div style="display:flex; gap:8px; align-items:center">
+            <button class="btn" disabled>Send</button>
+            <a style="color:var(--muted); font-size:13px">Note: Use phone/WhatsApp to confirm orders.</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+        <div>© Soham Gruhaudyog — Homemade Foods</div>
+        <!-- <div style="color:var(--muted)">Built for Mrs. Sushama Gang — Placeholders used for images and prices</div> -->
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /********* CONFIG - change these values as needed *********/
+    const MOBILE_NUMBER = '+91-9326706767'; // replace with real number
+    //const PRICE = 250; // default price
+
+    // Product list
+    const PRODUCTS = [
+      {id:1, name:'Khakra (Main Product)', img:'https://via.placeholder.com/600x400?text=Khakra', price:420 , about:'Made with Wheat and Pure Desi Ghee'},
+      {id:2, name:'Kurkure (Main Product)', img:'https://via.placeholder.com/600x400?text=Kurkure', price:250, about:'Made with Wheat and Refined Oil'},
+      {id:3, name:'Karajni', img:'https://via.placeholder.com/600x400?text=Karajni', price:400},
+      {id:4, name:'Barfi', img:'https://via.placeholder.com/600x400?text=Barfi', price:400},
+      {id:5, name:'Laddoo', img:'https://via.placeholder.com/600x400?text=Laddoo', price:350},
+      {id:6, name:'Chakali', img:'https://via.placeholder.com/600x400?text=Chakali', price:300},
+      {id:7, name:'Sweet Shankarpale', img:'https://via.placeholder.com/600x400?text=Shankarpale', price:350},
+      {id:8, name:'Khaare (Salty) Shankarpale', img:'https://via.placeholder.com/600x400?text=Shankarpale', price:350},
+
+      //{id:9, name:'Wheat Flour Kurkura', img:'https://via.placeholder.com/600x400?text=Kurkura'},
+      {id:10, name:'Maka Chivda', img:'https://via.placeholder.com/600x400?text=Maka+Chivda', price:250},
+      {id:11, name:'Pohe Chivda', img:'https://via.placeholder.com/600x400?text=Pohe+Chivda', price:250},
+      {id:12, name:'Bhajke Pohe Chivda', img:'https://via.placeholder.com/600x400?text=Bhajke+Pohe+Chivda', price:250},
+      {id:13, name:'Murmura Chivda', img:'https://via.placeholder.com/600x400?text=Murmura+Chivda', price:250},
+      {id:14, name:'Fiki Sev', img:'https://via.placeholder.com/600x400?text=Sev', price:250},
+      {id:15, name:'Spicy(Tikhi) Sev', img:'https://via.placeholder.com/600x400?text=Sev', price:250}
+
+    ];
+
+    /********* RENDER UI *********/
+    document.getElementById('phone-display').textContent = MOBILE_NUMBER;
+    document.getElementById('phone-display-2').textContent = MOBILE_NUMBER;
+    document.getElementById('call-btn').addEventListener('click', ()=> location.href = `tel:${MOBILE_NUMBER}`);
+    document.getElementById('whatsapp-btn').addEventListener('click', ()=> location.href = `https://wa.me/${MOBILE_NUMBER.replace(/[^0-9]/g,'')}`);
+    document.getElementById('order-now').addEventListener('click', ()=> location.href = `tel:${MOBILE_NUMBER}`);
+
+    const list = document.getElementById('products-list');
+    PRODUCTS.forEach(p =>{
+      const art = document.createElement('article');
+      art.className = 'card product';
+      art.innerHTML = `
+        <img src="${p.img}" alt="${p.name}" />
+        <div class="product-info">
+          <div style="font-weight:700">${p.name}</div>
+          <div style="margin-top:6px; color:var(--muted); font-size:13px">${p.about}</div>
+          <div style="margin-top:8px; display:flex; align-items:center; justify-content:space-between">
+            <div class="price">₹${p.price}</div>
+            <a href="tel:${MOBILE_NUMBER}" class="btn" style="padding:6px 10px; font-size:13px">Order</a>
+          </div>
+        </div>
+      `;
+      list.appendChild(art);
+    });
+
+    /********* LOGO SVG (insert & download) *********/
+    const logoSVG = `<?xml version='1.0' encoding='UTF-8'?>\n<svg xmlns='http://www.w3.org/2000/svg' width='70' height='70' viewBox='0 0 120 120'>\n  <rect width='120' height='120' rx='18' fill='#fff6e8'/>\n  <ellipse cx='60' cy='38' rx='36' ry='18' fill='#ffd68a'/>\n  <path d='M20 72c8-8 22-12 40-12s32 4 40 12v6c0 6-8 12-20 14-6 1-12 2-20 2s-14-1-20-2C28 90 20 84 20 78v-6z' fill='#ffb74d'/>\n  <text x='60' y='64' text-anchor='middle' font-family='Segoe UI, Roboto, Arial' font-weight='700' font-size='14' fill='#5b2e0c'>SOHAM</text>\n  <text x='60' y='80' text-anchor='middle' font-family='Segoe UI, Roboto, Arial' font-size='9' fill='#5b2e0c'>GRUHAUDYOG</text>\n</svg>`;
+
+    // insert preview
+    document.getElementById('logo-wrap').innerHTML = logoSVG;
+    // document.getElementById('logo-download-link').href = 'data:image/svg+xml;utf8,' + encodeURIComponent(logoSVG);
+    // document.getElementById('logo-download-link').setAttribute('download','soham-gruhaudyog-logo.svg');
+
+    // document.getElementById('download-logo').addEventListener('click', ()=>{
+    //   const blob = new Blob([logoSVG], {type:'image/svg+xml'});
+    //   const url = URL.createObjectURL(blob);
+    //   const a = document.createElement('a');
+    //   a.href = url; a.download = 'soham-gruhaudyog-logo.svg'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    // });
+
+  </script>
+</body>
+</html>
